@@ -16,10 +16,10 @@ const Navbar = () => {
       });
   };
     const links = <>
-    <li><NavLink to="/">Home</NavLink></li>
-    {/* <li><NavLink to="/about-us">About Us</NavLink></li> */}
+    <li><NavLink to="/" >Home</NavLink></li>
     <li><NavLink to="/bills">My Bills</NavLink></li>
     <li><NavLink to="/profile">Profile</NavLink></li>
+     {/* <li><NavLink to="/about-us">About Us</NavLink></li> */}
     </>
     return (
         <div className="navbar bg-base-100">
@@ -44,11 +44,7 @@ const Navbar = () => {
         <div className="navbar-end space-x-2">
 
 
-        <img
-          className="w-10 h-10 rounded-full border-2 border-indigo-500"
-          src={`${user ? user.photoURL : userIcon}`}
-          alt=""
-        />
+     
            {user ? (
           <button onClick={handleLogOut} className="btn btn-primary px-10 ">
             LogOut
@@ -62,7 +58,14 @@ const Navbar = () => {
 
 
 {user ? (
-         " "
+  <button className='cursor-pointer'>
+          <img
+          className="w-10 h-10 rounded-full border-2 border-indigo-500"
+          src={`${user ? user.photoURL : userIcon}`}
+          alt=""
+        />
+  </button>
+      
         ) : (
            <Link to="/auth/register" className="btn">Register</Link>
         )}

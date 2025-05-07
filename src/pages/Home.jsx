@@ -2,13 +2,16 @@ import React from "react";
 import Slider from "../components/Slider";
 import OrganizationSlider from "../components/OrganizationSlider";
 import TestimonialsSection from "../components/TestimonialsSection";
+import WhyChoose from "../components/WhyChoose";
 
 const Home = () => {
   return (
     <div>
 
       <Slider></Slider>
-      <OrganizationSlider/>
+      <WhyChoose/>
+      
+      
       {/* ServicesSection 
       NewsSection
       */}
@@ -27,6 +30,7 @@ const Home = () => {
       
       
       */}
+      <OrganizationSlider/>
     </div>
   );
 };
