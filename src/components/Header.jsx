@@ -3,7 +3,7 @@ import Navbar from './Navbar';
 
 const Header = () => {
     return (
-        <div>
+        <div className='w-11/12 mx-auto my-3'>
           <Navbar/>
         </div>
     );
