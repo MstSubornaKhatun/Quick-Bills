@@ -43,7 +43,11 @@ const Navbar = () => {
         <div className="navbar-end space-x-2">
 
 
-
+        {/* <img
+          className="w-12 rounded-full"
+          src={`${user ? user.photoURL : userIcon}`}
+          alt=""
+        /> */}
            {user ? (
           <button onClick={handleLogOut} className="btn btn-primary px-10 ">
             LogOut
@@ -53,7 +57,15 @@ const Navbar = () => {
             Login
           </Link>
         )}
-          <Link to="/auth/register" className="btn">Register</Link>
+
+
+
+{user ? (
+         " "
+        ) : (
+           <Link to="/auth/register" className="btn">Register</Link>
+        )}
+         
         </div>
       </div>
     );

@@ -1,42 +1,65 @@
+// import React from "react";
 
+// const BillsDetailsCard = ({ bill }) => {
+//   const { bill_type, organization, amount } = bill;
+//   return (
+//     <div>
+//       <div className="card lg:card-side bg-base-100 shadow-sm mt-10 mb-10">
+//         <figure>
+//           <img
+//             src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
+//             alt="Album"
+//           />
+//         </figure>
+//         <div className="p-10 lg:pl-56 space-x-7">
+//           <h2 className="card-title text-3xl mb-4">{bill_type} Bill</h2>
+//           <p className="text-2xl mb-4">Organization: {organization}</p>
+//           <p className="text-2xl mb-4">
+//             Amount:<span className="font-bold"> {amount} TK</span>
+//           </p>
+//           <p className="text-2xl mb-4">
+//             Due Date: {new Date(bill["due-date"]).toLocaleDateString()}
+//           </p>
+//           <button className="btn btn-primary px-12">Pay Bill</button>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// };
 
+// export default BillsDetailsCard;
 
-import React from 'react';
+import React from "react";
 
 const BillsDetailsCard = ({ bill }) => {
+  if (!bill) {
+    return <div className="text-center text-lg mt-10">Loading bill details...</div>;
+  }
+
+  const { bill_type, organization, amount } = bill;
+
   return (
-    <div className="w-11/12 mx-auto">
-      
-      {/* card */}
-      <div className="flex justify-between border border-gray-500 shadow-xl p-3 m-10 rounded-2xl">
-        {/* img */}
-        <div className="">
-        <img
-              src="https://i.ibb.co.com/Vp3HBNgm/Screenshot-2025-05-05-123232.png"
-              alt=""
-            className="w-48 h-48 " />
-        </div>
-        {/* text */}
-        <div className="flex gap-7 pt-20 text-xl">
-        <h2 className="">{bill.bill_type} Bill</h2>
-          <p className="">Organization: {bill.organization}</p>
-          <p>Amount:<span className="font-bold"> {bill.amount} TK</span></p>
-          <p>Due Date: {new Date(bill['due-date']).toLocaleDateString()}</p>
-        </div>
-        {/* btn */}
-        <div className="pt-20 pr-16 text-xl">
-          <button className="btn btn-primary">See Details</button>
+    <div>
+      <div className="card lg:card-side bg-base-100 shadow-sm mt-10 mb-10">
+        <figure>
+          <img
+            src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
+            alt="Bill"
+          />
+        </figure>
+        <div className="p-10 lg:pl-56 space-x-7">
+          <h2 className="card-title text-3xl mb-4">{bill_type} Bill</h2>
+          <p className="text-2xl mb-4">Organization: {organization}</p>
+          <p className="text-2xl mb-4">
+            Amount: <span className="font-bold">{amount} TK</span>
+          </p>
+          <p className="text-2xl mb-4">
+            Due Date: {new Date(bill["due-date"]).toLocaleDateString()}
+          </p>
+          <button className="btn btn-primary px-12">Pay Bill</button>
         </div>
       </div>
-
-     
-
-
-
-     
     </div>
-
-    
   );
 };
 

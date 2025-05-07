@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyApnd_XQGADI3Rfyd63u4Edgq3VURgmZB0",
-  authDomain: "pay-bill-management.firebaseapp.com",
-  projectId: "pay-bill-management",
-  storageBucket: "pay-bill-management.firebasestorage.app",
-  messagingSenderId: "273539209380",
-  appId: "1:273539209380:web:fd4ce8aa9dd61e653fee31"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

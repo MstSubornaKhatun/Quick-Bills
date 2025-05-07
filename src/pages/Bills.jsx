@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLoaderData } from 'react-router';
-import BillsDetailsCard from '../components/BillsDetailsCard';
+import BillsCard from '../components/BillsCard';
 
 const Bills = () => {
   const bills = useLoaderData();
@@ -13,7 +13,7 @@ const Bills = () => {
         bills and many more through bKash instantly and get digital receipts
       </p>
       {bills.map(bill => (
-        <BillsDetailsCard key={bill.id} bill={bill} />
+        <BillsCard key={bill.id} bill={bill} />
       ))}
     </div>
   );

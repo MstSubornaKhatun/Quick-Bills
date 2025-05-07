@@ -1,7 +1,7 @@
 import React, { createContext, useEffect, useState } from "react";
 export const AuthContext = createContext();
 import app from "../firebase/firebase.config";
-import { createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "firebase/auth";
+import { createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut, updateProfile } from "firebase/auth";
 
 
 
@@ -10,14 +10,17 @@ const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   console.log(user);
   const createUser = (email, password) => {
-    // setLoading(true);
+    setLoading(true);
     return createUserWithEmailAndPassword(auth, email, password);
   };
+  const [loading, setLoading] = useState(true);
+
+  console.log(loading, user);
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
-      // setLoading(false);
+      setLoading(false);
     });
     return () => {
       unsubscribe();
@@ -31,15 +34,17 @@ const AuthProvider = ({ children }) => {
 
 
   const signIn = (email, password) => {
-    // setLoading(true);
+    setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
 
 
   
-//   const [loading, setLoading] = useState(true);
 
-//   console.log(loading, user);
+  const updateUser = (updatedData) => {
+    return updateProfile(auth.currentUser, updatedData);
+  };
+
 
 //   const createUser = (email, password) => {
 //     setLoading(true);
@@ -47,10 +52,6 @@ const AuthProvider = ({ children }) => {
 //   };
 
 
-
-//   const updateUser = (updatedData) => {
-//     return updateProfile(auth.currentUser, updatedData);
-//   };
 
 
 
@@ -61,9 +62,9 @@ const AuthProvider = ({ children }) => {
     createUser,
     logOut,
     signIn,
-    // loading,
-    // setLoading,
-    // updateUser,
+    loading,
+    setLoading,
+    updateUser,
   };
   return <AuthContext value={authData}>{children}</AuthContext>;
 };
@@ -87,9 +88,9 @@ export default AuthProvider;
 // const auth = getAuth(app);
 // const AuthProvider = ({ children }) => {
 //   const [user, setUser] = useState(null);
-//   const [loading, setLoading] = useState(true);
+  // const [loading, setLoading] = useState(true);
 
-//   console.log(loading, user);
+  // console.log(loading, user);
 
   // const createUser = (email, password) => {
   //   setLoading(true);

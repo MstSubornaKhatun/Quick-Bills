@@ -1,7 +1,7 @@
 [
     {
       "id": 1,
-      "bill_type": "electricity",
+      "bill_type": "Electricity",
       "icon": "https://i.ibb.co/electricity-icon.png",
       "organization": "DESCO",
       "amount": 1890,
@@ -9,7 +9,7 @@
     },
     {
       "id": 2,
-      "bill_type": "gas",
+      "bill_type": "Gas",
       "icon": "https://i.ibb.co/gas-icon.png",
       "organization": "Tista",
       "amount": 1488,
@@ -17,7 +17,7 @@
     },
     {
       "id": 3,
-      "bill_type": "internet",
+      "bill_type": "Internet",
       "icon": "https://i.ibb.co/internet-icon.png",
       "organization": "Banglalion",
       "amount": 999,
@@ -25,7 +25,7 @@
     },
     {
       "id": 4,
-      "bill_type": "water",
+      "bill_type": "Water",
       "icon": "https://i.ibb.co/water-icon.png",
       "organization": "WASA",
       "amount": 650,
