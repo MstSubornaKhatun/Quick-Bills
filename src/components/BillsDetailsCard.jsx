@@ -48,15 +48,16 @@ const BillsDetailsCard = ({ bill }) => {
           />
         </figure>
         <div className="p-10 lg:pl-56 space-x-7">
-          <h2 className="card-title text-3xl mb-4">{bill_type} Bill</h2>
-          <p className="text-2xl mb-4">Organization: {organization}</p>
+          <p className="text-2xl mb-4 font-bold">{organization}</p>
+          <h2 className="text-2xl mb-4">{bill_type} Bill</h2>
+          
           <p className="text-2xl mb-4">
             Amount: <span className="font-bold">{amount} TK</span>
           </p>
           <p className="text-2xl mb-4">
             Due Date: {new Date(bill["due-date"]).toLocaleDateString()}
           </p>
-          <button className="btn btn-primary px-12">Pay Bill</button>
+          <button className="btn btn-primary px-28">Pay Bill</button>
         </div>
       </div>
     </div>

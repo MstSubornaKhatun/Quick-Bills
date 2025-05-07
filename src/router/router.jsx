@@ -44,10 +44,13 @@ const router = createBrowserRouter([
         {
           path: "/auth/login",
           element: <Login></Login>,
+          errorElement: <p className="text-red-500 text-center mt-10">Sorry, something went wrong during login. Please try again.</p>
         },
         {
           path: "/auth/register",
           element: <Register></Register>,
+          errorElement: <p className="text-red-500 text-center mt-10">Sorry, something went wrong during registration. Please try again.</p>
+
         },
       ],
     },

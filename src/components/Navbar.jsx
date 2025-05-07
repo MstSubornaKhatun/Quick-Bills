@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import { AuthContext } from '../provider/AuthProvider';
+import userIcon from "../assets/user.png";
 
 const Navbar = () => {
   const { user, logOut } = use(AuthContext);
@@ -16,7 +17,7 @@ const Navbar = () => {
   };
     const links = <>
     <li><NavLink to="/">Home</NavLink></li>
-    <li><NavLink to="/about-us">About Us</NavLink></li>
+    {/* <li><NavLink to="/about-us">About Us</NavLink></li> */}
     <li><NavLink to="/bills">My Bills</NavLink></li>
     <li><NavLink to="/profile">Profile</NavLink></li>
     </>
@@ -43,11 +44,11 @@ const Navbar = () => {
         <div className="navbar-end space-x-2">
 
 
-        {/* <img
-          className="w-12 rounded-full"
+        <img
+          className="w-10 h-10 rounded-full border-2 border-indigo-500"
           src={`${user ? user.photoURL : userIcon}`}
           alt=""
-        /> */}
+        />
            {user ? (
           <button onClick={handleLogOut} className="btn btn-primary px-10 ">
             LogOut

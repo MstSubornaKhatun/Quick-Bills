@@ -21,25 +21,25 @@ const Register = () => {
     const password = form.password.value;
     console.log({ name, photo, email, password });
     createUser(email, password)
-    .then((result) => {
-      const user = result.user;
-      // console.log(user);
-      updateUser({ displayName: name, photoURL: photo })
-        .then(() => {
-          setUser({ ...user, displayName: name, photoURL: photo });
-          navigate("/");
-        })
-        .catch((error) => {
-          console.log(error);
-          setUser(user);
-        });
-    })
-    .catch((error) => {
-      const errorCode = error.code;
-      const errorMessage = error.message;
-      alert(errorMessage, errorCode);
-      // ..
-    });
+      .then((result) => {
+        const user = result.user;
+        // console.log(user);
+        updateUser({ displayName: name, photoURL: photo })
+          .then(() => {
+            setUser({ ...user, displayName: name, photoURL: photo });
+            navigate("/");
+          })
+          .catch((error) => {
+            console.log(error);
+            setUser(user);
+          });
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        alert(errorMessage, errorCode);
+        // ..
+      });
   };
   return (
     <div className="flex justify-center min-h-screen items-center">
@@ -79,14 +79,25 @@ const Register = () => {
             />
             {/* passowrd  */}
             <label className="label">Password</label>
-            <input
-              name="password"
-              type="password"
-              className="input"
-              placeholder="Password"
-              required
-            />
-
+            <label className="input validator">
+              <input
+                type="password"
+                name="password"
+                required
+                placeholder="Password"
+                minLength="6"
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}"
+                title="Must be more than 6 characters, including number, lowercase letter, uppercase letter"
+              />
+            </label>
+            <p className="validator-hint hidden">
+              Must be more than 6 characters, including
+              <br />
+              At least one number <br />
+              At least one lowercase letter <br />
+              At least one uppercase letter
+            </p>
+            <br />
             <button type="submit" className="btn btn-neutral mt-4">
               Register
             </button>
