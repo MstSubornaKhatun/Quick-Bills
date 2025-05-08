@@ -21,7 +21,7 @@ const ForgotPassword = () => {
   return (
     <div className="flex justify-center items-center min-h-screen">
       <form onSubmit={handleSubmit} className="card p-8 bg-base-100 shadow-lg w-96">
-        <h2 className="text-2xl font-bold text-center mb-6">Forgot Password</h2>
+        <h2 className="text-2xl font-bold text-center underline mb-6">Forgot Password</h2>
         <input
           type="email"
           placeholder="Enter your email"

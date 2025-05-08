@@ -3,7 +3,7 @@ import React from "react";
 const FAQSection = () => {
   return (
     <div className="w-11/12 mx-auto">
-      <h1 className="text-2xl font-bold text-center mb-6 mt-24">
+      <h1 className="text-2xl md:text-4xl font-bold text-center mb-12 text-blue-600">
         Frequently Asked Questions
       </h1>
       <div className="join join-vertical bg-base-100 lg:w-7xl lg:pl-40 mx-auto mb-11">
