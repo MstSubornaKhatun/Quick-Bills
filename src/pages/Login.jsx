@@ -19,7 +19,7 @@ const Login = () => {
       .then((result) => {
         const user = result.user;
         console.log(user);
-        navigate(`${location.state ? location.state : "/bills"}`);
+        navigate(`${location.state ? location.state : "/"}`);
       })
       .catch((error) => {
         const errorCode = error.code;
@@ -32,7 +32,7 @@ const Login = () => {
     googleSignIn()
         .then(result => {
             console.log(result.user)
-            navigate(location?.state || '/bills')
+            navigate(location?.state || '/')
         })
         .catch(error => {
             console.log(error)
@@ -76,7 +76,7 @@ const Login = () => {
               required
             />
             <div>
-            <Link to="/auth/forgot-password" className="text-blue-600">
+            <Link to="/auth/forgot-password" className="text-blue-600 underline">
     Forgot Password?
   </Link>
 
@@ -89,7 +89,7 @@ const Login = () => {
             </button>
             <p className="font-semibold text-center pt-5">
               Dont’t Have An Account ?{" "}
-              <Link className="text-secondary" to="/auth/register">
+              <Link className="text-blue-500" to="/auth/register">
                 Register
               </Link>
             </p>

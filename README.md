@@ -1,12 +1,26 @@
-# React + Vite
+# QuickBills
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+QuickBills is an online platform that allows users to instantly pay their utility bills such as electricity, water, gas, internet, telephone, TV, credit card bills, and more, all in one place. 
 
-Currently, two official plugins are available:
+## Purpose
+QuickBills helps users simplify their bill payment process by providing a user-friendly interface and instant payment capabilities. This platform ensures that users can pay their bills anytime, anywhere, and receive digital receipts for each payment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live URL
+[QuickBills Live](#) (live-link)
 
-## Expanding the ESLint configuration
+## Key Features
+- *User Registration and Login*: Secure sign-up and login system using email or Google authentication.
+- *Bill Payments*: Pay various bills including electricity, water, gas, internet, telephone, TV, and credit cards.
+- *Instant Payment*: Bills are processed and paid instantly.
+- *Digital Receipts*: After each payment, users receive digital receipts for their records.
+- *Balance Tracking*: View and manage your account balance directly within the platform.
+- *Responsive Design*: Fully responsive interface for mobile and desktop.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## NPM Packages Used
+- react: A JavaScript library for building user interfaces.
+- react-router-dom: A library for handling routing in React applications.
+- firebase: For user authentication and data management.
+- react-icons: A library for using various icons in React applications.
+- daisyUI: A plugin for Tailwind CSS to add additional UI components.
+- tailwindcss: A utility-first CSS framework for building custom designs.
+
