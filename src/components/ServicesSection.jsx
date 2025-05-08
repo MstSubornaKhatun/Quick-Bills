@@ -1,4 +1,3 @@
-// ServicesSection.jsx
 import React from 'react';
 
 const services = [

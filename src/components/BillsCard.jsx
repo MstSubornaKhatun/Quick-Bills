@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router';
 const BillsCard = ({bill}) => {
-    const { id, bill_type, organization, amount} = bill;
+    const { id, bill_type, organization, amount, image} = bill;
     return (
       <div className="w-11/12 mx-auto">
         
@@ -10,7 +10,7 @@ const BillsCard = ({bill}) => {
           {/* img */}
           <div className="">
           <img
-                src="https://i.ibb.co.com/Vp3HBNgm/Screenshot-2025-05-05-123232.png"
+                src={image}
                 alt=""
               className="w-48 h-48 " />
           </div>

@@ -1,4 +1,3 @@
-// NewsSection.jsx
 import React from 'react';
 
 const news = [

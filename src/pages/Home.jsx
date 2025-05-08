@@ -1,8 +1,9 @@
 import React from "react";
 import Slider from "../components/Slider";
 import OrganizationSlider from "../components/OrganizationSlider";
-import TestimonialsSection from "../components/TestimonialsSection";
 import WhyChoose from "../components/WhyChoose";
+import ServicesSection from "../components/ServicesSection";
+import NewsSection from "../components/NewsSection";
 
 const Home = () => {
   return (
@@ -11,26 +12,13 @@ const Home = () => {
       <Slider></Slider>
       <WhyChoose/>
       
+      <ServicesSection/>
+        <NewsSection/>
+       <OrganizationSlider/>
+    
       
-      {/* ServicesSection 
-      NewsSection
-      */}
-      <TestimonialsSection></TestimonialsSection>
-      {/* FAQSection */}
-
-      {/* 
-      
-       <Slider/>
-                  <OrganizationSlider/>
-                  <ServicesSection/>
-                  </>
-                  <TestimonialsSection/>
-                  <FAQSection/>
-      
-      
-      
-      */}
-      <OrganizationSlider/>
+     
+     
     </div>
   );
 };

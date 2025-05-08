@@ -2,6 +2,7 @@
     {
       "id": 1,
       "bill_type": "Electricity",
+      "image": "https://i.ibb.co.com/ZRNbkdzJ/Screenshot-2025-05-05-125410.png",
       "icon": "https://i.ibb.co/electricity-icon.png",
       "organization": "DESCO",
       "amount": 1890,
@@ -10,6 +11,7 @@
     {
       "id": 2,
       "bill_type": "Gas",
+      "image": "https://i.ibb.co.com/24XTY5Z/Whats-App-Image-2025-05-05-at-13-08-34-dab55ec0.jpg",
       "icon": "https://i.ibb.co/gas-icon.png",
       "organization": "Tista",
       "amount": 1488,
@@ -18,6 +20,7 @@
     {
       "id": 3,
       "bill_type": "Internet",
+      "image": "https://i.ibb.co.com/jPkWLQtv/Screenshot-2025-05-08-112255.png",
       "icon": "https://i.ibb.co/internet-icon.png",
       "organization": "Banglalion",
       "amount": 999,
@@ -26,6 +29,7 @@
     {
       "id": 4,
       "bill_type": "Water",
+      "image": "https://i.ibb.co.com/24XTY5Z/Whats-App-Image-2025-05-05-at-13-08-34-dab55ec0.jpg",
       "icon": "https://i.ibb.co/water-icon.png",
       "organization": "WASA",
       "amount": 650,
