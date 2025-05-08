@@ -2,17 +2,17 @@
     {
       "id": 1,
       "bill_type": "Electricity",
-      "image": "https://i.ibb.co.com/ZRNbkdzJ/Screenshot-2025-05-05-125410.png",
-      "icon": "https://i.ibb.co/electricity-icon.png",
-      "organization": "DESCO",
+      "image": "https://i.postimg.cc/VNW1wjLF/Screenshot-2025-05-08-211648.png",
+      "icon": "https://i.ibb.co.com/mFFFTZFq/renewable-energy-11644675.png",
+      "organization": "NESCO",
       "amount": 1890,
       "due-date": "2025-03-22T06:57:58.110Z"
     },
     {
       "id": 2,
       "bill_type": "Gas",
-      "image": "https://i.ibb.co.com/24XTY5Z/Whats-App-Image-2025-05-05-at-13-08-34-dab55ec0.jpg",
-      "icon": "https://i.ibb.co/gas-icon.png",
+      "image": "https://i.ibb.co.com/BmrK8Jp/Screenshot-2025-05-08-212533.png",
+      "icon": "https://i.ibb.co.com/rKTGhB2Q/gas-cylinder-16370446.png",
       "organization": "Tista",
       "amount": 1488,
       "due-date": "2025-03-28T06:57:58.110Z"
@@ -21,7 +21,7 @@
       "id": 3,
       "bill_type": "Internet",
       "image": "https://i.ibb.co.com/jPkWLQtv/Screenshot-2025-05-08-112255.png",
-      "icon": "https://i.ibb.co/internet-icon.png",
+      "icon": "https://i.ibb.co.com/kgkcNsMR/invoice-2400391.png",
       "organization": "Banglalion",
       "amount": 999,
       "due-date": "2025-03-26T06:57:58.110Z"
@@ -30,7 +30,7 @@
       "id": 4,
       "bill_type": "Water",
       "image": "https://i.ibb.co.com/24XTY5Z/Whats-App-Image-2025-05-05-at-13-08-34-dab55ec0.jpg",
-      "icon": "https://i.ibb.co/water-icon.png",
+      "icon": "https://i.ibb.co.com/kV2tH9M5/raindrop-4867899.png",
       "organization": "WASA",
       "amount": 650,
       "due-date": "2025-03-30T06:57:58.110Z"
