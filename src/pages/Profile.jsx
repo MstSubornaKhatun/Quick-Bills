@@ -32,7 +32,7 @@ const Profile = () => {
         photoURL
       });
       setSuccess('Profile updated successfully!');
-      setShowEditForm(false); // Hide form after update
+      setShowEditForm(false);
     }
   };
 
@@ -42,7 +42,7 @@ const Profile = () => {
   };
 
   if (!user) {
-    return <p className="text-center mt-10">Loading profile...</p>;
+    return <p className="text-center mt-44 h-54">Loading profile...</p>;
   }
 
   return (

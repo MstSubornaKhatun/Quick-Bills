@@ -1,28 +1,62 @@
-// FAQSection.jsx
-import React from 'react';
-
-const faqs = [
-  {
-    question: 'How to add a bill?',
-    answer: 'Go to Dashboard > Add Bill and enter the details.',
-  },
-  {
-    question: 'How to confirm a payment?',
-    answer: 'After selecting a bill, click Pay and follow the steps.',
-  },
-];
+import React from "react";
 
 const FAQSection = () => {
   return (
-    <div className="bg-gray-50 py-10 px-4">
-      <h2 className="text-2xl font-bold text-center mb-6">Frequently Asked Questions</h2>
-      <div className="max-w-4xl mx-auto space-y-4">
-        {faqs.map((faq, i) => (
-          <div key={i} className="bg-white p-4 rounded shadow">
-            <h3 className="font-semibold">{faq.question}</h3>
-            <p className="text-gray-600 mt-2">{faq.answer}</p>
+    <div className="w-11/12 mx-auto">
+      <h1 className="text-2xl font-bold text-center mb-6 mt-24">
+        Frequently Asked Questions
+      </h1>
+      <div className="join join-vertical bg-base-100 lg:w-7xl lg:pl-40 mx-auto mb-11">
+        <div className="collapse collapse-arrow join-item border-base-300 border">
+          <input type="radio" name="my-accordion-4" defaultChecked />
+          <div className="collapse-title font-semibold">
+            1. How can I pay a bill on QuickBills?
           </div>
-        ))}
+          <div className="collapse-content text-sm">
+            After logging in, go to the "My Bills" page and click the “Pay Bill”
+            button next to the bill you want to pay.
+          </div>
+        </div>
+        <div className="collapse collapse-arrow join-item border-base-300 border">
+          <input type="radio" name="my-accordion-4" />
+          <div className="collapse-title font-semibold">
+            2. How will I know if my bill payment was successful?
+          </div>
+          <div className="collapse-content text-sm">
+            A green check mark (✅) will appear on the bill card once the
+            payment is successfully completed.
+          </div>
+        </div>
+        <div className="collapse collapse-arrow join-item border-base-300 border">
+          <input type="radio" name="my-accordion-4" />
+          <div className="collapse-title font-semibold">
+            3. Can I pay the same bill more than once?
+          </div>
+          <div className="collapse-content text-sm">
+            No, to avoid duplicate payments, once a bill is paid, the payment
+            option is disabled for that bill.
+          </div>
+        </div>
+        <div className="collapse collapse-arrow join-item border-base-300 border">
+          <input type="radio" name="my-accordion-4" />
+          <div className="collapse-title font-semibold">
+            4. I forgot my password. What should I do?
+          </div>
+          <div className="collapse-content text-sm">
+            Click on “Forgot Password?” on the Login page and enter your email.
+            A reset link will be sent to your inbox.
+          </div>
+        </div>
+        <div className="collapse collapse-arrow join-item border-base-300 border">
+          <input type="radio" name="my-accordion-4" />
+          <div className="collapse-title font-semibold">
+            5. How can I update my profile information?
+          </div>
+          <div className="collapse-content text-sm">
+            Go to the “My Profile” page and click the “Update” button to change
+            your name and photo URL.
+          </div>
+        </div>
       </div>
     </div>
   );

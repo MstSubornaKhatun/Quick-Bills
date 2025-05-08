@@ -1,7 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import Home from "../pages/Home";
 import MainLayout from "../layouts/MainLayout";
-import AboutUs from "../pages/AboutUs";
 import AuthLayout from "../layouts/AuthLayout";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
@@ -10,6 +9,7 @@ import BillsDetails from "../pages/BillsDetails";
 import Bills from "../pages/Bills";
 import PrivateRoute from "../provider/PrivateRoute";
 import Loading from "../pages/Loading";
+import ForgotPassword from "../components/ForgotPassword";
 
 const router = createBrowserRouter([
     {
@@ -19,10 +19,6 @@ const router = createBrowserRouter([
         {
           path: "/",
           element: <Home/>
-        },
-        {
-          path: "about-us",
-          element: <AboutUs/>
         },
         {
           path: "/bills",
@@ -52,6 +48,10 @@ const router = createBrowserRouter([
           errorElement: <p className="text-red-500 text-center mt-10">Sorry, something went wrong during registration. Please try again.</p>
 
         },
+        {
+        path: "/auth/forgot-password",
+        element: <ForgotPassword />
+        }
       ],
     },
     {

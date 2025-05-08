@@ -4,6 +4,7 @@ import Footer from '../components/Footer';
 import { Outlet } from 'react-router';
 import { useNavigation } from 'react-router';
 import Loading from '../pages/Loading';
+import { ToastContainer } from 'react-toastify';
 
 const MainLayout = () => {
     const {state}=useNavigation();
@@ -12,7 +13,8 @@ const MainLayout = () => {
             <Header/>
             <main>
                 {state == "loading" ? <Loading/> :   <Outlet></Outlet>}
-                
+                <ToastContainer />
+
               
             </main>
 

@@ -7,9 +7,9 @@ import { Autoplay } from 'swiper/modules';
 
 const Slider = () => {
   const images = [
-    'https://i.ibb.co.com/Vp3HBNgm/Screenshot-2025-05-05-123232.png',
-    'https://i.ibb.co.com/Vp3HBNgm/Screenshot-2025-05-05-123232.png',
-    'https://i.ibb.co.com/Vp3HBNgm/Screenshot-2025-05-05-123232.png',
+    'https://i.postimg.cc/zDTdVFDd/Screenshot-2025-05-08-195421.png',
+    'https://i.postimg.cc/0y4Gtz2M/Screenshot-2025-05-08-195446.png',
+    'https://i.postimg.cc/h409kytq/Screenshot-2025-05-08-195608.png',
   ];
 
   return (
@@ -23,7 +23,7 @@ const Slider = () => {
       >
         {images.map((img, index) => (
           <SwiperSlide key={index}>
-            <img src={img} alt={`Slide ${index + 1}`} className="w-full h-auto rounded-lg" />
+            <img src={img} alt={`Slide ${index + 1}`} className=" rounded-lg" />
           </SwiperSlide>
         ))}
       </Swiper>

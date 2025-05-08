@@ -23,8 +23,6 @@ const Login = () => {
       })
       .catch((error) => {
         const errorCode = error.code;
-        // const errorMessage = error.message;
-        // alert(errorCode, errorMessage);
         setError(errorCode);
       });
   };
@@ -78,7 +76,10 @@ const Login = () => {
               required
             />
             <div>
-              <a className="link link-hover">Forgot password?</a>
+            <Link to="/auth/forgot-password" className="text-blue-600">
+    Forgot Password?
+  </Link>
+
             </div>
 
             {error && <p className="text-red-400 text-xs">{error}</p>}

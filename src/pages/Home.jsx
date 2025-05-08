@@ -4,6 +4,7 @@ import OrganizationSlider from "../components/OrganizationSlider";
 import WhyChoose from "../components/WhyChoose";
 import ServicesSection from "../components/ServicesSection";
 import NewsSection from "../components/NewsSection";
+import FAQSection from "../components/FAQSection";
 
 const Home = () => {
   return (
@@ -15,6 +16,7 @@ const Home = () => {
       <ServicesSection/>
         <NewsSection/>
        <OrganizationSlider/>
+       <FAQSection/>
     
       
      
